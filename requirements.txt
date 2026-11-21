@@ -1,0 +1,12 @@
+jax==0.5.3
+jaxlib==0.5.3
+numpy==2.2.4
+pandas==2.2.3
+scipy==1.15.2
+matplotlib==3.10.1
+flax==0.10.6
+optax==0.2.4
+orbax-checkpoint==0.11.13
+torch==2.6.0
+scikit-learn==1.6.1
+tqdm==4.67.1

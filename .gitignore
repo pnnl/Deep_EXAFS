@@ -1,0 +1,13 @@
+# Generated intermediate data and model outputs
+data/interim/
+outputs/
+
+# Python bytecode and environments
+__pycache__/
+*.py[cod]
+*.pyc
+.venv/
+jax_env/
+
+# OS / editor artifacts
+.DS_Store
