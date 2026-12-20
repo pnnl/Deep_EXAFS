@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and our paper."
+title: "Deep_EXAFS"
+version: "1.0.0"
+date-released: "2026-12-03"
+url: "https://github.com/pnnl/Deep_EXAFS"
+authors:
+  - family-names: "Haney"
+    given-names: "Vicky G."
+  - family-names: "Miralles"
+    given-names: "Giselle"
+  - family-names: "Howard"
+    given-names: "Amanda A."
+  - family-names: "Everling"
+    given-names: "Kate"
+  - family-names: "Strube"
+    given-names: "Jan"
+preferred-citation:
+  type: article
+  title: "Operator Learning Method for Predicting Extended X-Ray Absorption Fine Structure from Truncated X-Ray Absorption Spectra"
+  year: 2026
+  doi: "10.48550/arXiv.2612.05008"
+  url: "https://arxiv.org/abs/2612.05008"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.05008"
+      description: "arXiv preprint"
+  authors:
+    - family-names: "Haney"
+      given-names: "Vicky G."
+    - family-names: "Ohmer"
+      given-names: "Christopher"
+    - family-names: "Miralles"
+      given-names: "Giselle"
+    - family-names: "Tetef"
+      given-names: "Samantha"
+    - family-names: "Kas"
+      given-names: "Joshua"
+    - family-names: "Sarangi"
+      given-names: "Ritimukta"
+    - family-names: "Howard"
+      given-names: "Amanda A."
+    - family-names: "Everling"
+      given-names: "Kate"
+    - family-names: "Strube"
+      given-names: "Jan"
+    - family-names: "Stinis"
+      given-names: "Panos"

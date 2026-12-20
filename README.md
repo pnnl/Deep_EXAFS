@@ -80,3 +80,32 @@ Behaviour is controlled by optional environment variables (such as `TRAIN_ON`, `
 ```bash
 TRAIN_ON=XAFS TRAIN_ITER=kspace_Train_10_25 JAX_SEED=0 python DeepONet_kspace_GPU.py
 ```
+
+## CITATION
+
+### Paper
+
+```bibtex
+@misc{haney2026operator,
+  title         = {Operator Learning Method for Predicting Extended X-Ray Absorption Fine Structure from Truncated X-Ray Absorption Spectra},
+  author        = {Haney, Vicky G. and Ohmer, Christopher and Miralles, Giselle and Tetef, Samantha and Kas, Joshua and Sarangi, Ritimukta and Howard, Amanda A. and Everling, Kate and Strube, Jan and Stinis, Panos},
+  year          = {2026},
+  eprint        = {2612.05008},
+  archivePrefix = {arXiv},
+  primaryClass  = {physics.comp-ph},
+  doi           = {10.48550/arXiv.2612.05008},
+  url           = {https://arxiv.org/abs/2612.05008}
+}
+```
+
+### Software
+
+```bibtex
+@software{haney2026software,
+  author  = {Haney, Vicky G. and Miralles, Giselle and Howard, Amanda A. and Everling, Kate and Strube, Jan},
+  title   = {<YOUR-REPO-NAME>},
+  year    = {2026},
+  version = {1.0.0},
+  url     = {<https://github.com>}
+}
+```
