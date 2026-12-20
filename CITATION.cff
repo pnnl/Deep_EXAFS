@@ -4,6 +4,7 @@ title: "Deep_EXAFS"
 version: "1.0.0"
 date-released: "2026-12-03"
 url: "https://github.com/pnnl/Deep_EXAFS"
+doi: "10.5281/zenodo.25434951"
 authors:
   - family-names: "Haney"
     given-names: "Vicky G."

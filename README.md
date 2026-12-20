@@ -103,9 +103,10 @@ TRAIN_ON=XAFS TRAIN_ITER=kspace_Train_10_25 JAX_SEED=0 python DeepONet_kspace_GP
 ```bibtex
 @software{haney2026software,
   author  = {Haney, Vicky G. and Miralles, Giselle and Howard, Amanda A. and Everling, Kate and Strube, Jan},
-  title   = {<YOUR-REPO-NAME>},
+  title   = {Deep_EXAFS},
   year    = {2026},
   version = {1.0.0},
-  url     = {<https://github.com>}
+  url     = {https://github.com/pnnl/Deep_EXAFS},
+  doi     = {10.5281/zenodo.25434951}
 }
 ```
