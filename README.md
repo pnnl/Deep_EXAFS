@@ -1,5 +1,7 @@
 # Deep_EXAFS
 
+This repository contains code and data to train a deep operator network for the prediction of EXAFS spectra of biological samples. The accompanying publication is [arXiv:2612.05008](https://doi.org/10.48550/arXiv.2612.05008).
+
 ## CONTENTS
 
 All scripts resolve paths relative to the repository root (`Deep_EXAFS/`).
